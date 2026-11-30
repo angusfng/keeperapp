@@ -22,7 +22,7 @@ Ideas for when Search Console doesn't suggest anything better. An idea only coun
 - [ ] What to do when iPhone storage is full
 - [ ] Why Photos takes up so much space on iPhone
 - [ ] What is System Data on iPhone
-- [ ] How to free up iCloud storage
+- [x] How to free up iCloud storage
 - [ ] How much space does a photo take on iPhone (HEIF vs JPEG)
 - [ ] How to see the size of a photo or video on iPhone
 - [x] Optimize iPhone Storage: what it does
