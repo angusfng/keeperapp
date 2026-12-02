@@ -31,7 +31,7 @@ Ideas for when Search Console doesn't suggest anything better. An idea only coun
 - [x] How to transfer photos from iPhone to a PC
 - [ ] How to transfer photos from iPhone to a Mac
 - [ ] How to move photos from iCloud to Google Photos
-- [ ] How to back up iPhone photos before deleting them
+- [x] How to back up iPhone photos before deleting them
 - [ ] How to turn off iCloud Photos without losing photos
 
 ## Organizing
