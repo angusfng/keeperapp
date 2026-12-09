@@ -35,7 +35,7 @@ Ideas for when Search Console doesn't suggest anything better. An idea only coun
 - [ ] How to turn off iCloud Photos without losing photos
 
 ## Organizing
-- [ ] How to organize photos on iPhone
+- [x] How to organize photos on iPhone
 - [ ] How to find old photos on iPhone
 - [ ] How to clean up your camera roll
 
