@@ -44,4 +44,4 @@ Ideas for when Search Console doesn't suggest anything better. An idea only coun
 - [x] Best photo cleaner apps for iPhone
 - [x] Swipe ("Tinder for photos") apps for cleaning up your camera roll
 - [ ] Best apps to find duplicate photos on iPhone
-- [ ] Best apps to free up iPhone storage
+- [x] Best apps to free up iPhone storage
