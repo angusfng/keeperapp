@@ -3,7 +3,7 @@
 Ideas for when Search Console doesn't suggest anything better. An idea only counts once it matches a Search Console query group with 10+ impressions, or an autocomplete group of 3+ suggestions (see PLAYBOOK step 2). Tick a topic off (`- [x]`) once it's published. Facts must still come from trusted sources at writing time. Nothing here is a fact to copy.
 
 ## Deleting
-- [ ] How to delete all photos from iPhone
+- [x] How to delete all photos from iPhone
 - [x] How to delete screenshots on iPhone
 - [x] How to delete duplicate photos on iPhone
 - [ ] How to delete videos on iPhone to save space
