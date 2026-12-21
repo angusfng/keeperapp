@@ -37,7 +37,7 @@ Ideas for when Search Console doesn't suggest anything better. An idea only coun
 ## Organizing
 - [x] How to organize photos on iPhone
 - [ ] How to find old photos on iPhone
-- [ ] How to clean up your camera roll
+- [x] How to clean up your camera roll
 
 ## Comparisons (Saturday runs, see PLAYBOOK "Comparison articles")
 - [x] Best apps to delete photos on iPhone
