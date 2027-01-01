@@ -53,3 +53,4 @@
 - [The best apps to clean up your camera roll, compared](https://keeperphoto.app/guides/best-apps-to-clean-up-camera-roll)
 - [How much storage do photos take up on iPhone?](https://keeperphoto.app/guides/how-much-storage-do-photos-take-up-on-iphone)
 - [How to delete photos from Messages on iPhone](https://keeperphoto.app/guides/how-to-delete-photos-from-messages-on-iphone)
+- [Does deleting photos on iPad delete them from iPhone?](https://keeperphoto.app/guides/does-deleting-photos-on-ipad-delete-from-iphone)
